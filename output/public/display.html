@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Display · Appointment Desk</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="display">
+  <header class="topbar">
+    <h1>Now Calling</h1>
+    <div class="topbar-right">
+      <span class="live" id="live" title="Connection to server">● Live</span>
+      <button class="btn btn-sm btn-light" id="sound-toggle" type="button">🔇 Enable sound</button>
+      <span class="clock" id="clock"></span>
+    </div>
+  </header>
+
+  <main class="display-main">
+    <section class="call-card" id="call-card" aria-live="assertive">
+      <p class="call-label">Appointment number</p>
+      <div class="call-number" id="call-number">—</div>
+      <div class="call-name" id="call-name">Waiting for the doctor to call…</div>
+      <span class="status-pill" id="call-status" hidden></span>
+      <p class="call-time" id="call-time"></p>
+    </section>
+
+    <aside class="side-panels">
+      <section class="panel">
+        <h2>Up next</h2>
+        <ol class="queue" id="up-next"></ol>
+      </section>
+      <section class="panel">
+        <h2>Recently completed</h2>
+        <ol class="queue" id="recent"></ol>
+      </section>
+    </aside>
+  </main>
+
+  <script type="module" src="js/display.js"></script>
+</body>
+</html>
