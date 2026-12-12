@@ -1,0 +1,12 @@
+# Render Blueprint: one free web service running the generated KeshavSoft backend.
+services:
+  - type: web
+    name: appointment-system
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/v1/appointments
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

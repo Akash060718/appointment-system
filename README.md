@@ -38,6 +38,12 @@ Then open:
 
 Appointments are stored in **`output/data/appointments.json`**.
 
+### Deploy (live URL)
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Akash060718/appointment-system)
+
+`render.yaml` sets up one free Render web service that runs `npm run build` and then `npm start`. The generated server reads Render's `PORT` variable. On the free plan the service sleeps after about 15 minutes without traffic, and the JSON file resets when the service restarts or redeploys.
+
 ---
 
 ## KeshavSoft repositories and packages used
